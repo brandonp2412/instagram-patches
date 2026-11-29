@@ -48,16 +48,11 @@ For reproducing verification:
 
 No APK, signing key, or third-party application code is included.
 
-## Hide follow recommendations
+## Hide reel author comments
 
-An independent [Morphe](https://morphe.software/) patch bundle to hide suggested accounts to follow, profile recommendation carousels and suggestions in follow requests.
+Filters comments and loaded replies written by the owner of a Reel, including pinned comment rows. Compares account IDs on the display list rather than matching text or usernames. Non-Reel posts and reply controls are not targeted. Compatible with stock Instagram 456.0.0.53.78.
 
-Requires **FeurStagram 456.0.0.53.78** (com.instagram.android). It does not require GramForge or the notification patch. Stock Instagram is not supported: the feed filter uses FeurStagram hooks.
-
-The original [GramForge implementation](https://github.com/brandonp2412/GramForge/blob/main/tools/patch-follow-recommendations.py) was confirmed working on a Samsung Galaxy S25. This port uses the same four hooks; normal posts, Reels, sharing and real follow requests are not targeted.
-
-
-Select **Hide follow recommendations** on the matching FeurStagram APK. Morphe Desktop 2.1.1 with `--validate` successfully applied the standalone patch to FeurStagram 456, modifying exactly four classes and rebuilding and signing successfully. The standalone port has not yet been exercised in a logged-in account.
+Morphe Desktop applied this patch with `--validate`, modifying one class. Authenticated end-to-end testing on Waydroid used an isolated previous-generation clone and the same live [Reel](https://www.instagram.com/reel/DgOE3MQzubU/) before and after applying the patch. The author’s reply was visible without the patch, absent with it, restored when the baseline was reinstalled, and absent again when the patch was reapplied. Neighboring comments and both reply pagination controls remained visible. Android ART rejected the initial inline branch implementation; the corrected patch moves its control flow into a separate helper method and passed the live test. Pinned comments and ordinary non-Reel posts were not separately exercised in this run.
 
 ## Patch list
 
@@ -85,4 +80,4 @@ Select **Hide follow recommendations** on the matching FeurStagram APK. Morphe D
 
 ## License
 
-[GPL-3.0](LICENSE). Not affiliated with Instagram, Meta, Morphe, or FeurStagram.
+[GPL-3.0](LICENSE). Not affiliated with Instagram, Meta, Morphe, or HushGram.

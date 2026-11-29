@@ -1,3 +1,9 @@
+## [2.0.1](https://github.com/brandonp2412/instagram-patches/compare/v2.0.0...v2.0.1) (2026-11-29)
+
+### 🐛 Bug Fixes
+
+* preserve standalone legacy follow recommendations compatibility ([0e2ea71](https://github.com/brandonp2412/instagram-patches/commit/0e2ea713f4af5830ebefee432af99aa4121bdef6))
+
 ## [2.0.0](https://github.com/brandonp2412/instagram-patches/compare/v1.2.1...v2.0.0) (2026-11-29)
 
 ### ⚠ BREAKING CHANGES

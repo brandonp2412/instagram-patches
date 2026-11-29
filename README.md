@@ -48,6 +48,17 @@ For reproducing verification:
 
 No APK, signing key, or third-party application code is included.
 
+## Hide follow recommendations
+
+An independent [Morphe](https://morphe.software/) patch bundle to hide suggested accounts to follow, profile recommendation carousels and suggestions in follow requests.
+
+Requires **FeurStagram 456.0.0.53.78** (com.instagram.android). It does not require GramForge or the notification patch. Stock Instagram is not supported: the feed filter uses FeurStagram hooks.
+
+The original [GramForge implementation](https://github.com/brandonp2412/GramForge/blob/main/tools/patch-follow-recommendations.py) was confirmed working on a Samsung Galaxy S25. This port uses the same four hooks; normal posts, Reels, sharing and real follow requests are not targeted.
+
+
+Select **Hide follow recommendations** on the matching FeurStagram APK. Morphe Desktop 2.1.1 with `--validate` successfully applied the standalone patch to FeurStagram 456, modifying exactly four classes and rebuilding and signing successfully. The standalone port has not yet been exercised in a logged-in account.
+
 ## Hide reel author comments
 
 Filters comments and loaded replies written by the owner of a Reel, including pinned comment rows. Compares account IDs on the display list rather than matching text or usernames. Non-Reel posts and reply controls are not targeted. Compatible with stock Instagram 456.0.0.53.78.

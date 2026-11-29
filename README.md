@@ -57,22 +57,22 @@ Morphe Desktop applied this patch with `--validate`, modifying one class. Authen
 ## Patch list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.2.1](https://github.com/brandonp2412/instagram-patches/releases/tag/v1.2.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;2 patches total
+> **[v2.0.0](https://github.com/brandonp2412/instagram-patches/releases/tag/v2.0.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;2 patches total
 <details open>
-<summary>📦 Instagram (FeurStagram)&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
+<summary>📦 Instagram&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
 
 **Package name:** `com.instagram.android`
 
 **🎯 Supported versions:**
 
-| 456.0.0.53.78 |
-| :---: |
+| 454.0.0.13.77 | 456.0.0.53.78 |
+| :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
-| [Hide follow recommendations](#hide-follow-recommendations) | Hide suggested accounts to follow without hiding normal posts or sharing. Requires FeurStagram 456.0.0.53.78. |  |
 | [Hide notification prompts](#hide-notification-prompts) | Hide Instagram's notification opt-in nags without disabling notifications. |  |
+| [Hide reel author comments](#hide-reel-author-comments) | Hide comments written by the author of a Reel on their own Reel. |  |
 
 </details>
 

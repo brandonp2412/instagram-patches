@@ -1,3 +1,15 @@
+## [2.0.0](https://github.com/brandonp2412/instagram-patches/compare/v1.2.1...v2.0.0) (2026-11-29)
+
+### ⚠ BREAKING CHANGES
+
+* retire the legacy follow recommendations patch.
+* replace legacy follow recommendations patch with Reel author filtering
+
+### ✨ New Features
+
+* release stock-compatible Reel author filtering ([1a3e380](https://github.com/brandonp2412/instagram-patches/commit/1a3e380dc92554a56901070dc5b2cd21d028b213))
+* replace legacy follow recommendations patch with Reel author filtering ([ca71d83](https://github.com/brandonp2412/instagram-patches/commit/ca71d833c15e7eb7cfcefb9a53f28f05bc755b27))
+
 ## [1.2.1](https://github.com/brandonp2412/instagram-patches/compare/v1.2.0...v1.2.1) (2026-11-28)
 
 ### 🐛 Bug Fixes
